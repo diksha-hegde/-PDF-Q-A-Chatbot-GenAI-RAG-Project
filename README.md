@@ -28,24 +28,18 @@ Copy the key and paste it in your .env file
 ## How It Works
 PDF -> Text Chunks -> Embeddings -> ChromaDB -> Question -> Embedding -> Similarity Search -> Top Chunks -> LLM (Groq) -> Answer
 
-#### Load the PDF and extract its text
-#### Chunk the text with overlap so context isn't lost at boundaries
-#### Embed each chunk into a numerical vector
-#### Store the vectors in a persistent ChromaDB collection
-#### Retrieve the chunks closest in meaning to the user's question
-#### Generate an answer with the LLM, restricted to the retrieved context
-#### Tech Stack
-#### Component	Tool
-#### LLM	Groq API
-#### Orchestration	LangChain
-#### Vector database	ChromaDB
-#### Frontend	Streamlit
-#### Language	Python
-#### Config / secrets	python-dotenv
+#### 1.Load the PDF and extract its text
+#### 2.Chunk the text with overlap so context isn't lost at boundaries
+#### 3.Embed each chunk into a numerical vector
+#### 4.Store the vectors in a persistent ChromaDB collection
+#### 5.Retrieve the chunks closest in meaning to the user's question
+#### 6.Generate an answer with the LLM, restricted to the retrieved context
 
 # Concepts Covered
--Calling an LLM through an API
+-Calling an LLM through an API.
+
 -Prompt engineering with system messages
+
 -Token limits and why documents must be chunked
 -Chunk size and chunk overlap
 -Text embeddings
