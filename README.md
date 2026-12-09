@@ -35,16 +35,22 @@ PDF -> Text Chunks -> Embeddings -> ChromaDB -> Question -> Embedding -> Similar
 #### 5.Retrieve the chunks closest in meaning to the user's question
 #### 6.Generate an answer with the LLM, restricted to the retrieved context
 
-# Concepts Covered
--Calling an LLM through an API.
+### Concepts Covered
+-Calling an LLM through an API
 
 -Prompt engineering with system messages
 
 -Token limits and why documents must be chunked
+
 -Chunk size and chunk overlap
+
 -Text embeddings
+
 -Semantic (meaning-based) search with a vector database
+
 -Retrieval Augmented Generation
+
 -Reducing hallucinations by grounding answers in retrieved text
+
 -Managing state in Streamlit
 
