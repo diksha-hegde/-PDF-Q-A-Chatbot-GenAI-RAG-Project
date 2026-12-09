@@ -5,8 +5,8 @@ Quick Setup
 # 1. Install dependencies
 pip install -r requirements.txt
 
-# 2. Add your Groq API key to .env
-#    Get free key at: https://console.groq.com/keys
+## 2. Add your Groq API key to .env
+   Get free key at: https://console.groq.com/keys
 
 # 3. Run modules one by one (learning path)
 llm_connection.py
