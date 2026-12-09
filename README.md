@@ -1,21 +1,22 @@
-A step-by-step Retrieval Augmented Generation (RAG) chatbot that lets you upload any PDF and ask questions about it. Built with Groq + LangChain + ChromaDB + Streamlit.
+### A step-by-step Retrieval Augmented Generation (RAG) chatbot that lets you upload any PDF and ask questions about it. Built with Groq + LangChain + ChromaDB + Streamlit.
 
 
-Quick Setup
-# 1. Install dependencies
+### Quick Setup
+
+## 1. Install dependencies
 pip install -r requirements.txt
 
 ## 2. Add your Groq API key to .env
-   Get free key at: https://console.groq.com/keys
+Get free key at: https://console.groq.com/keys
 
-# 3. Run modules one by one (learning path)
+## 3. Run modules one by one (learning path)
 llm_connection.py
 prompt_template.py
-pdf_loader.py    # needs a sample.pdf
-vector_database.py  # needs a sample.pdf
-rag_chain.py     # needs a sample.pdf
+pdf_loader.py    
+vector_database.py  
+rag_chain.py    
 
-# 4. Run the final app
+## 4. Run the final app
 streamlit run app.py
 
 ## Get Your Free API Key
@@ -24,10 +25,9 @@ Sign up / log in
 Click "Create API Key"
 Copy the key and paste it in your .env file
 
-# How It Works
-PDF -> Text Chunks -> Embeddings -> ChromaDB
-                                       |
-Question -> Embedding -> Similarity Search -> Top Chunks -> LLM (Groq) -> Answer
+## How It Works
+PDF -> Text Chunks -> Embeddings -> ChromaDB -> Question -> Embedding -> Similarity Search -> Top Chunks -> LLM (Groq) -> Answer
+
 #### Load the PDF and extract its text
 #### Chunk the text with overlap so context isn't lost at boundaries
 #### Embed each chunk into a numerical vector
